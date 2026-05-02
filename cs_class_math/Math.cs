@@ -79,7 +79,10 @@ public static class Mathh
         a %= b;
         return a;
     }
+    public static void bla()
+    {
 
+    }
     public static bool isPrime(int n)
     {
         if (n == 2)

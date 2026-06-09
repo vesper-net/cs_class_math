@@ -9,8 +9,7 @@ namespace cs_class_math
         
             public static void Main(string[] args)
             {
-            Console.WriteLine(Mathh.round(7.6));
+            Console.WriteLine(Mathh.divide(0, 12));
             }
-        
     }
 }

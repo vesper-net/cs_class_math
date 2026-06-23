@@ -9,7 +9,7 @@ namespace cs_class_math
         
             public static void Main(string[] args)
             {
-            Console.WriteLine(Mathh.divide(0, 12));
+            Console.WriteLine(Mathh.Round(78.7887844));
             }
     }
 }

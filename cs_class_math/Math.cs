@@ -6,8 +6,8 @@ using System.Threading.Tasks;
 
 public static class Mathh
 {
-    public static double Pi = 3.1415926535;
-    public static double e = 2.7182818284;
+    private const double Pi = 3.1415926535;
+    private const double e = 2.7182818284;
 
     public static double Add(double a, double b)
     {
@@ -71,7 +71,7 @@ public static class Mathh
         return a;
     }
 
-    public static long Fac(long a) 
+    public static long Fac(int a) 
     {
         long result_of_fac = 1;
 

@@ -6,10 +6,10 @@ namespace cs_class_math
 
     internal class Program
     {
-        
-            public static void Main(string[] args)
-            {
-            do 
+
+        public static void Main(string[] args)
+        {
+            do
             {
                 Console.WriteLine("\tCalculator");
 
@@ -30,122 +30,144 @@ namespace cs_class_math
 
                 int choice = Convert.ToInt32(Console.ReadLine());
 
-                if (choice == 1)
+                switch (choice)
                 {
-                    Console.Write("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.Write("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Addition operation result: " + Mathh.Add(a, b) + "\n");
-                }
+                    case 1:
+                        {
+                            Console.Write("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.Write("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Addition operation result: " + Mathh.Add(a, b) + "\n");
+                            break;
+                        }
 
-                else if (choice == 2) 
-                {
-                    Console.Write("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.Write("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Subtraction operation result: " + Mathh.Subtract(a, b) + "\n");
-                }
+                    case 2:
 
-                else if (choice == 3)
-                {
-                    Console.Write("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.Write("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Multiplication operation result: " + Mathh.Multiply(a, b) + "\n");
-                }
+                        {
+                            Console.Write("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.Write("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Subtraction operation result: " + Mathh.Subtract(a, b) + "\n");
+                            break;
+                        }
 
-                else if (choice == 4)
-                {
-                    Console.Write("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.Write("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Division operation result: " + Mathh.Divide(a, b) + "\n");
-                }
+                    case 3:
+                        {
+                            Console.Write("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.Write("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Multiplication operation result: " + Mathh.Multiply(a, b) + "\n");
+                            break;
+                        }
 
-                else if (choice == 5)
-                {
-                    Console.Write("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.Write("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Power operation result: " + Mathh.Power(a, b) + "\n");
-                }
+                    case 4:
+                        {
+                            Console.Write("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.Write("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Division operation result: " + Mathh.Divide(a, b) + "\n");
+                            break;
+                        }
 
-                else if (choice == 6)
-                {
-                    Console.WriteLine("Enter root number: ");
-                    double a = Convert.ToDouble(Console.ReadLine());
-                    Console.WriteLine("Square root operation result: " + Mathh.Sqr(a) + "\n");
-                }
+                    case 5:
+                        {
+                            Console.Write("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.Write("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Power operation result: " + Mathh.Power(a, b) + "\n");
+                            break;
+                        }
 
-                else if (choice == 7)
-                {
-                    Console.WriteLine("Enter your number: ");
-                    double a = Convert.ToDouble(Console.ReadLine());
-                    Console.WriteLine("Absolute number is " + Mathh.Abs(a) + "\n");
-                }
+                    case 6:
+                        {
+                            Console.WriteLine("Enter root number: ");
+                            double a = Convert.ToDouble(Console.ReadLine());
+                            Console.WriteLine("Square root operation result: " + Mathh.Sqr(a) + "\n");
+                            break;
+                        }
 
-                else if (choice == 8)
-                {
-                    Console.WriteLine("Enter your number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Factorial operation result: " + Mathh.Fac(a) + "\n");
-                }
+                    case 7:
+                        {
+                            Console.WriteLine("Enter your number: ");
+                            double a = Convert.ToDouble(Console.ReadLine());
+                            Console.WriteLine("Absolute number is " + Mathh.Abs(a) + "\n");
+                            break;
+                        }
 
-                else if (choice == 9)
-                {
-                    Console.WriteLine("Enter first number: ");
-                    double a = Convert.ToDouble(Console.ReadLine());
-                    Console.WriteLine("Enter second number: ");
-                    double b = Convert.ToDouble(Console.ReadLine());
-                    Console.WriteLine("Module division operation result: " + Mathh.Mod(a, b) + "\n");
-                }
-                else if (choice == 10)
-                {
-                    Console.WriteLine("Enter your number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Is prime? " + Mathh.IsPrime(a) + "\n");
-                }
-                else if (choice == 11)
-                {
-                    Console.WriteLine("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Greatest common division operation result: " + Mathh.Gcd(a, b) + "\n");
-                }
-                else if (choice == 12)
-                {
-                    Console.WriteLine("Enter first number: ");
-                    int a = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Enter second number: ");
-                    int b = Convert.ToInt32(Console.ReadLine());
-                    Console.WriteLine("Least common multiple operation result: " + Mathh.Lcm(a, b) + "\n");
-                }
-                else if (choice == 13)
-                {
-                    Console.WriteLine("Enter your number: ");
-                    double a = Convert.ToDouble(Console.ReadLine());
-                    Console.WriteLine("Round operation result: " + Mathh.Round(a) + "\n");
-                }
+                    case 8:
+                        {
+                            Console.WriteLine("Enter your number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Factorial operation result: " + Mathh.Fac(a) + "\n");
+                            break;
+                        }
 
-                else if (choice == 0)
-                {
-                    Console.WriteLine("Exiting the program...");
-                    break;
-                }
+                    case 9:
+                        {
+                            Console.WriteLine("Enter first number: ");
+                            double a = Convert.ToDouble(Console.ReadLine());
+                            Console.WriteLine("Enter second number: ");
+                            double b = Convert.ToDouble(Console.ReadLine());
+                            Console.WriteLine("Module division operation result: " + Mathh.Mod(a, b) + "\n");
+                            break;
+                        }
 
-                else
-                {
-                    Console.WriteLine("unknown command");
+                    case 10:
+                        {
+                            Console.WriteLine("Enter your number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Is prime? " + Mathh.IsPrime(a) + "\n");
+                            break;
+                        }
+
+                    case 11:
+                        {
+                            Console.WriteLine("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Greatest common division operation result: " + Mathh.Gcd(a, b) + "\n");
+                            break;
+                        }
+
+                    case 12:
+                        {
+                            Console.WriteLine("Enter first number: ");
+                            int a = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Enter second number: ");
+                            int b = Convert.ToInt32(Console.ReadLine());
+                            Console.WriteLine("Least common multiple operation result: " + Mathh.Lcm(a, b) + "\n");
+                            break;
+                        }
+
+                    case 13:
+                        {
+                            Console.WriteLine("Enter your number: ");
+                            double a = Convert.ToDouble(Console.ReadLine());
+                            Console.WriteLine("Round operation result: " + Mathh.Round(a) + "\n");
+                            break;
+                        }
+
+                    case 0:
+                        {
+                            Console.WriteLine("Exiting the program...");
+                            return;
+                        }
+
+                    default:
+                        {
+                            Console.WriteLine("unknown command");
+                            break;
+                        }
+
                 }
-                
             }
             while (true);
-            }
+        }
     }
 }

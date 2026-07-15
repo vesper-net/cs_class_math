@@ -35,7 +35,7 @@ public static class Mathh
         return a / b;
     }
 
-    public static int Power(int a, int b)
+    public static long Power(int a, int b)
     {
         if (b == 0)
         {
